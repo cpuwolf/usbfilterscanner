@@ -1,3 +1,4 @@
+// Developed by Wei Shuai(cpuwolf @gmail.com), January 2026.
 #include <windows.h>
 #include <tchar.h>
 #include <iostream>
@@ -8,8 +9,8 @@
 #pragma comment(lib, "version.lib")
 #pragma comment(lib, "advapi32.lib")
 
-// Helper to convert wstring to lowercase for loose comparison
-std::wstring ToLower(std::wstring s) {
+    // Helper to convert wstring to lowercase for loose comparison
+    std::wstring ToLower(std::wstring s) {
     std::transform(s.begin(), s.end(), s.begin(), ::towlower);
     return s;
 }
